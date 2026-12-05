@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#061a14" />
+  <title>A Special Surprise for Zulfa ✨</title>
+  <meta name="description" content="A personal celebration from Bangladesh to Madiun, Indonesia — celebrating Zulfa on her new journey as a Hotel Hostess." />
+
+  <!-- Social Link Preview -->
+  <meta property="og:title" content="A Special Surprise for Zulfa ✨" />
+  <meta property="og:description" content="Someone from Bangladesh has a special message waiting behind the door." />
+  <meta property="og:type" content="website" />
+
+  <!-- Inline Luxury Crest Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23061f18'/%3E%3Crect x='4' y='4' width='56' height='56' rx='11' fill='none' stroke='%23d4af37' stroke-width='2'/%3E%3Cpath d='M32 14l4.2 10.4L47 25.6l-8.2 7.4 2.4 10.8L32 38.2l-9.2 5.6 2.4-10.8L17 25.6l10.8-1.2z' fill='%23f2d680'/%3E%3C/svg%3E" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="state-mystery">
+  <!-- Ambient Background & Canvas Layer -->
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-radial ambient-radial--top"></div>
+    <div class="ambient-radial ambient-radial--bottom"></div>
+    <div class="ambient-vignette"></div>
+  </div>
+  <canvas id="particle-canvas" class="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Top Controls -->
+  <header class="top-bar">
+    <div class="hotel-crest-pill" aria-label="Five-star celebration edition">
+      <span class="crest-stars" aria-hidden="true">★★★★★</span>
+      <span class="crest-label">GRAND CONCIERGE INVITATION</span>
+    </div>
+
+    <button
+      type="button"
+      id="sound-toggle"
+      class="sound-toggle"
+      aria-pressed="false"
+      aria-label="Toggle celebration music and sound effects"
+    >
+      <span class="sound-icon" aria-hidden="true">
+        <!-- Muted / Unmuted icon toggled via CSS & JS -->
+        <svg class="icon-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+          <line x1="23" y1="9" x2="17" y2="15"></line>
+          <line x1="17" y1="9" x2="23" y2="15"></line>
+        </svg>
+        <svg class="icon-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </svg>
+      </span>
+      <span class="sound-text">Sound Off</span>
+    </button>
+  </header>
+
+  <!-- =========================================================
+       STAGE 1: OPENING SCREEN — THE MYSTERY
+       ========================================================= -->
+  <section
+    id="mystery-screen"
+    class="mystery-screen"
+    aria-labelledby="mystery-title"
+  >
+    <div class="mystery-inner">
+      <div class="mystery-copy">
+        <p class="eyebrow-tag reveal-fade" style="--delay: 0.1s">
+          <span class="dot-ornament" aria-hidden="true"></span>
+          PRIVATE INVITATION · MADIUN
+          <span class="dot-ornament" aria-hidden="true"></span>
+        </p>
+
+        <h1 id="mystery-title" class="mystery-title reveal-fade" style="--delay: 0.25s">
+          A little surprise is waiting for you...
+        </h1>
+
+        <p class="mystery-subtitle reveal-fade" style="--delay: 0.45s">
+          Someone from Bangladesh has a special message for you.
+        </p>
+      </div>
+
+      <!-- Luxury 5-Star Hotel Double Door -->
+      <div class="door-stage reveal-fade" style="--delay: 0.6s">
+        <div class="door-aura" aria-hidden="true"></div>
+
+        <div
+          id="hotel-door-frame"
+          class="hotel-door-frame"
+          role="button"
+          tabindex="0"
+          aria-label="Luxury hotel suite doors. Press Enter or click to open your surprise."
+        >
+          <!-- Top Arch Pediment -->
+          <div class="door-arch-header" aria-hidden="true">
+            <span class="arch-stars">★ ★ ★ ★ ★</span>
+            <span class="arch-suite">SUITE MADIUN</span>
+          </div>
+
+          <!-- Inner Golden Radiance Revealed Behind Doors -->
+          <div class="door-interior-glow" aria-hidden="true">
+            <div class="interior-light-beam"></div>
+            <div class="interior-sparkles"></div>
+          </div>
+
+          <!-- Center Seam Golden Light Leak (Before Opening) -->
+          <div class="door-seam-light" aria-hidden="true"></div>
+
+          <!-- Left Door Leaf -->
+          <div class="door-leaf door-leaf--left" aria-hidden="true">
+            <div class="door-panel-outer">
+              <div class="door-molding door-molding--top"></div>
+              <div class="door-molding door-molding--bottom"></div>
+              <div class="door-handle door-handle--left">
+                <span class="handle-plate"></span>
+                <span class="handle-bar"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Door Leaf -->
+          <div class="door-leaf door-leaf--right" aria-hidden="true">
+            <div class="door-panel-outer">
+              <div class="door-molding door-molding--top"></div>
+              <div class="door-molding door-molding--bottom"></div>
+              <div class="door-handle door-handle--right">
+                <span class="handle-plate"></span>
+                <span class="handle-bar"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Marble Threshold -->
+          <div class="door-threshold" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="mystery-cta-wrap reveal-fade" style="--delay: 0.8s">
+        <button type="button" id="open-surprise-btn" class="btn-luxury-primary">
+          <span class="btn-sheen" aria-hidden="true"></span>
+          <span class="btn-label">Open Your Surprise ✨</span>
+        </button>
+        <p class="mystery-hint">Tap the door or button to enter</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STAGE 2–5: GRAND CELEBRATION EXPERIENCE
+       ========================================================= -->
+  <main id="celebration-main" class="celebration-main" hidden>
+
+    <!-- STAGE 2: GRAND REVEAL & PORTRAIT -->
+    <section class="hero-reveal" aria-labelledby="grand-headline">
+      <div class="container hero-container">
+        <div class="hero-crest" aria-hidden="true">
+          <span class="line-gold"></span>
+          <span class="crest-badge">★★★★★ &nbsp; FIVE-STAR MILESTONE</span>
+          <span class="line-gold"></span>
+        </div>
+
+        <!-- Luxury Portrait Frame -->
+        <div class="portrait-showcase">
+          <div class="portrait-halo" aria-hidden="true"></div>
+          <div class="portrait-ring-outer">
+            <div class="portrait-ring-inner">
+              <figure class="portrait-figure">
+                <img
+                  src="assets/zulfa-portrait.jpg"
+                  alt="Portrait of Zulfa smiling warmly in a black hijab and cream shirt"
+                  class="portrait-img"
+                  width="480"
+                  height="556"
+                  decoding="async"
+                  fetchpriority="high"
+                />
+              </figure>
+            </div>
+            <!-- Corner Gold Flourishes -->
+            <span class="frame-gem frame-gem--top" aria-hidden="true">✦</span>
+            <span class="frame-gem frame-gem--bottom" aria-hidden="true">✦</span>
+          </div>
+
+          <div class="portrait-plaque">
+            <span class="plaque-name">ZULFA</span>
+            <span class="plaque-divider" aria-hidden="true">·</span>
+            <span class="plaque-city">MADIUN, INDONESIA</span>
+          </div>
+        </div>
+
+        <!-- Main Animated Congratulatory Headline -->
+        <div class="hero-typography">
+          <h1 id="grand-headline" class="grand-headline">
+            SELAMAT, ZULFA! <span class="celebration-emoji" aria-hidden="true">🎉</span>
+          </h1>
+
+          <div class="you-did-it-pill">
+            <span>YOU DID IT!</span>
+          </div>
+
+          <p class="achievement-lead">
+            Congratulations on your new journey as a <strong class="hostess-highlight">HOTEL HOSTESS!</strong>
+          </p>
+        </div>
+
+        <a href="#letter-section" class="scroll-indicator" aria-label="Scroll down to read your personal message">
+          <span class="scroll-text">Continue Your Celebration</span>
+          <span class="scroll-chevron" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- STAGE 3: PERSONAL CONGRATULATORY LETTER -->
+    <section id="letter-section" class="letter-section" aria-labelledby="letter-heading">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <p class="section-eyebrow">PERSONAL CONCIERGE DISPATCH</p>
+          <h2 id="letter-heading" class="section-title">A Special Note Just for You</h2>
+        </div>
+
+        <div class="envelope-stage scroll-reveal">
+          <!-- Interactive Button / Sealed Card -->
+          <div class="envelope-trigger-wrap" id="envelope-trigger-wrap">
+            <div class="envelope-preview" aria-hidden="true">
+              <div class="envelope-flap-visual"></div>
+              <div class="wax-seal">
+                <span>S</span>
+              </div>
+              <p class="envelope-addressed">To: Zulfa · Madiun</p>
+            </div>
+
+            <button
+              type="button"
+              id="reveal-letter-btn"
+              class="btn-luxury-secondary"
+              aria-expanded="false"
+              aria-controls="letter-card"
+            >
+              <span class="btn-sheen" aria-hidden="true"></span>
+              <span class="btn-label">A Message for You 💌</span>
+            </button>
+          </div>
+
+          <!-- Unfolded Ivory Luxury Letter -->
+          <article
+            id="letter-card"
+            class="letter-card"
+            aria-hidden="true"
+            hidden
+          >
+            <div class="letter-paper">
+              <div class="letter-top-ornament" aria-hidden="true">
+                <span>✦</span>
+                <span class="ornament-rule"></span>
+                <span class="letter-monogram">S → Z</span>
+                <span class="ornament-rule"></span>
+                <span>✦</span>
+              </div>
+
+              <div class="letter-body">
+                <p class="letter-greeting letter-line">
+                  Zulfa, selamat atas diterimanya sebagai Hotel Hostess!
+                </p>
+
+                <p class="letter-line">
+                  Aku ikut senang mendengar kabar baik ini. Semoga pekerjaan barumu menjadi awal dari perjalanan yang penuh pengalaman, kesempatan, dan kesuksesan.
+                </p>
+
+                <p class="letter-line">
+                  Semoga kamu selalu percaya diri, memberikan pelayanan terbaik, dan menyambut setiap tamu dengan senyum serta kehangatan.
+                </p>
+
+                <p class="letter-line">
+                  Terus belajar, terus berkembang, dan jangan pernah berhenti bersinar.
+                </p>
+
+                <p class="letter-line">
+                  Kamu pantas mendapatkan kesempatan ini. Wishing you all the best for this beautiful new chapter of your life!
+                </p>
+              </div>
+
+              <footer class="letter-signature letter-line">
+                <p class="sig-closing">With warm wishes,</p>
+                <p class="sig-name">SEFAT</p>
+                <p class="sig-origin">From Bangladesh 🇧🇩 to Madiun, Indonesia 🇮🇩</p>
+
+                <!-- Animated Airplane Flight Arc: Bangladesh -> Indonesia -->
+                <div class="flight-route-card" aria-label="Animated flight route from Bangladesh to Madiun, Indonesia">
+                  <div class="flight-endpoint flight-endpoint--origin">
+                    <span class="endpoint-dot"></span>
+                    <span class="endpoint-label">Bangladesh 🇧🇩</span>
+                  </div>
+
+                  <svg
+                    id="flight-svg"
+                    class="flight-svg"
+                    viewBox="0 0 360 92"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <defs>
+                      <linearGradient id="routeGold" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#b8912a" stop-opacity="0.45" />
+                        <stop offset="50%" stop-color="#f2d680" stop-opacity="1" />
+                        <stop offset="100%" stop-color="#b8912a" stop-opacity="0.65" />
+                      </linearGradient>
+                      <filter id="softGoldGlow" x="-30%" y="-30%" width="160%" height="160%">
+                        <feGaussianBlur stdDeviation="2.5" result="blur" />
+                        <feMerge>
+                          <feMergeNode in="blur" />
+                          <feMergeNode in="SourceGraphic" />
+                        </feMerge>
+                      </filter>
+                    </defs>
+
+                    <!-- Subtle baseline shadow arc -->
+                    <path
+                      d="M 28 70 Q 180 6 332 70"
+                      stroke="#d4af37"
+                      stroke-opacity="0.18"
+                      stroke-width="1.5"
+                    />
+
+                    <!-- Glowing dotted flight path -->
+                    <path
+                      id="flight-arc-path"
+                      d="M 28 70 Q 180 6 332 70"
+                      stroke="url(#routeGold)"
+                      stroke-width="2.2"
+                      stroke-linecap="round"
+                      stroke-dasharray="4 7"
+                      filter="url(#softGoldGlow)"
+                    />
+
+                    <!-- Start & End Beacon Nodes -->
+                    <circle cx="28" cy="70" r="4.5" fill="#f2d680" filter="url(#softGoldGlow)" />
+                    <circle cx="332" cy="70" r="4.5" fill="#f2d680" filter="url(#softGoldGlow)" />
+
+                    <!-- Animated Airplane Group -->
+                    <g id="flight-plane" transform="translate(28, 70)" filter="url(#softGoldGlow)">
+                      <path
+                        d="M11 0 L-5 -5.5 L-2.5 0 L-5 5.5 Z M-1 -1.5 L-7 -9 L-4.5 -9 L2 -1.5 Z M-1 1.5 L-7 9 L-4.5 9 L2 1.5 Z"
+                        fill="#b8891e"
+                        stroke="#fff7dc"
+                        stroke-width="0.6"
+                        stroke-linejoin="round"
+                      />
+                    </g>
+                  </svg>
+
+                  <div class="flight-endpoint flight-endpoint--dest">
+                    <span class="endpoint-dot"></span>
+                    <span class="endpoint-label">Madiun, Indonesia 🇮🇩</span>
+                  </div>
+                </div>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGE 4: SPECIAL COMPLIMENT CARDS -->
+    <section class="compliments-section" aria-labelledby="compliments-heading">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <p class="section-eyebrow">HOSPITALITY &amp; EXCELLENCE</p>
+          <h2 id="compliments-heading" class="section-title">Three Wishes for Your Journey</h2>
+        </div>
+
+        <div class="compliments-grid">
+          <article class="compliment-card scroll-reveal" style="--card-delay: 0.05s">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" />
+                <circle cx="12" cy="12" r="3.5" />
+              </svg>
+            </div>
+            <span class="card-number" aria-hidden="true">01</span>
+            <h3 class="card-title">A New Beginning</h3>
+            <p class="card-text">Every great journey starts with one opportunity.</p>
+          </article>
+
+          <article class="compliment-card scroll-reveal" style="--card-delay: 0.18s">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
+              </svg>
+            </div>
+            <span class="card-number" aria-hidden="true">02</span>
+            <h3 class="card-title">Grace &amp; Confidence</h3>
+            <p class="card-text">May you shine with confidence in every interaction.</p>
+          </article>
+
+          <article class="compliment-card scroll-reveal" style="--card-delay: 0.31s">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 21V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v15" />
+                <path d="M9 21v-7a3 3 0 0 1 6 0v7" />
+                <path d="M2 21h20" />
+                <circle cx="13.5" cy="14.5" r="0.6" fill="currentColor" />
+              </svg>
+            </div>
+            <span class="card-number" aria-hidden="true">03</span>
+            <h3 class="card-title">Endless Possibilities</h3>
+            <p class="card-text">May this opportunity open many beautiful doors.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGE 5: FINAL INTERACTIVE SURPRISE CTA -->
+    <section class="finale-section scroll-reveal" aria-labelledby="finale-heading">
+      <div class="container finale-container">
+        <div class="finale-card">
+          <p class="section-eyebrow">ONE FINAL TOAST</p>
+          <h2 id="finale-heading" class="finale-prompt">Ready for your closing gift?</h2>
+
+          <button type="button" id="final-surprise-btn" class="btn-luxury-primary btn-finale">
+            <span class="btn-sheen" aria-hidden="true"></span>
+            <span class="btn-label">One Last Surprise ❤️</span>
+          </button>
+        </div>
+
+        <footer class="page-footer">
+          <p class="footer-credit">Crafted with warm wishes by Sefat 🇧🇩 · For Zulfa in Madiun 🇮🇩</p>
+          <button type="button" id="replay-entrance-btn" class="btn-text-subtle">
+            ↻ Replay Door Entrance
+          </button>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FULL-SCREEN FINAL SURPRISE OVERLAY
+       ========================================================= -->
+  <div
+    id="final-overlay"
+    class="final-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="final-overlay-title"
+    hidden
+  >
+    <div class="final-overlay-backdrop" aria-hidden="true"></div>
+    <canvas id="finale-canvas" class="finale-canvas" aria-hidden="true"></canvas>
+
+    <div class="final-overlay-content">
+      <button
+        type="button"
+        id="close-final-btn"
+        class="overlay-close-btn"
+        aria-label="Close final surprise message"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="final-crest" aria-hidden="true">★ ★ ★ ★ ★</div>
+
+      <h2 id="final-overlay-title" class="final-message-headline">
+        Zulfa, keep shining. The world is waiting to see what you can achieve!
+      </h2>
+
+      <p class="final-message-sub">
+        Sending a little happiness from Bangladesh to you in Madiun.
+      </p>
+
+      <div class="final-route-pill" aria-hidden="true">
+        <span>🇧🇩 Bangladesh</span>
+        <span class="pill-spark">✦ ─── ✈ ─── ✦</span>
+        <span>Madiun 🇮🇩</span>
+      </div>
+
+      <div class="final-actions">
+        <button type="button" id="replay-sparkles-btn" class="btn-luxury-secondary">
+          <span class="btn-sheen" aria-hidden="true"></span>
+          <span class="btn-label">Shower More Gold ✨</span>
+        </button>
+
+        <button type="button" id="back-to-page-btn" class="btn-text-subtle btn-text-subtle--light">
+          Return to Celebration
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
